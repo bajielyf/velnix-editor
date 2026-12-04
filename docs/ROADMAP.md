@@ -254,14 +254,14 @@ package name, executable name, and release process.
 
 ## Milestones
 
-### M1: 0.1.8 Patch Release Cleanup
+### M1: 0.2.0 Release Preparation
 
-- Confirm release metadata for version `0.1.8`.
+- Confirm release metadata for version `0.2.0`.
 - Confirm package contents and installed files.
 - Complete build, test, package, and install validation.
 - Finish release notes and known limitations.
 
-### M2: Patch Release, 0.1.8
+### M2: Release 0.2.0
 
 - Publish package artifact.
 - Publish changelog and known issues.

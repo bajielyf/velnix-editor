@@ -7,7 +7,7 @@ and source-code work.
 
 Built with GTK, Scintilla, and Lexilla, Velnix Editor focuses on direct, efficient editing workflows in a clean native desktop application.
 
-Current release target: **0.1.8**.
+Current release target: **0.2.0**.
 
 ## Screenshot
 
@@ -45,7 +45,7 @@ Current demos focus on implemented editing workflows in the current release.
 
 - Native GTK interface with fast startup and low overhead
 - Multi-tab editing for text and source files, with menu, command-line, and
-  drag-and-drop file opening
+  drag-and-drop file opening, including multi-selection in File → Open
 - Scrollable tab navigation with wheel support, active-tab reveal, and visual
   drag-and-drop reordering feedback
 - Non-modal find and replace with backwards search, syntax highlighting,
@@ -112,8 +112,8 @@ To publish a GitHub Release, first make sure the version in `CMakeLists.txt`
 and `CHANGELOG.md` is current, then push a matching version tag:
 
 ```bash
-git tag v0.1.8
-git push origin v0.1.8
+git tag v0.2.0
+git push origin v0.2.0
 ```
 
 The tag must match the CMake project version. A successful tagged build uses
@@ -134,7 +134,8 @@ User configuration is stored under `~/.config/velnix-editor/` by default.
 - [Known Limitations](docs/KNOWN_ISSUES.md)
 - [Third-Party Notices](docs/THIRD_PARTY_NOTICES.md)
 - [Release Checklist](docs/RELEASE_CHECKLIST.md)
-- [Release Notes 0.1.8](docs/RELEASE_NOTES_0.1.8.md)
+- [Release Notes 0.2.0](docs/RELEASE_NOTES_0.2.0.md)
+- [Release Notes 0.1.8](docs/RELEASE_NOTES_0.1.8.md) - historical release snapshot
 - [Release Notes 0.1.7](docs/RELEASE_NOTES_0.1.7.md) - historical release snapshot
 - [Release Notes 0.1.6](docs/RELEASE_NOTES_0.1.6.md) - historical release snapshot
 - [Release Notes 0.1.5](docs/RELEASE_NOTES_0.1.5.md) - historical release snapshot

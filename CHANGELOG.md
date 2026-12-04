@@ -2,6 +2,23 @@
 
 All notable project-level changes intended for published releases should be recorded in this file.
 
+## [0.2.0] - 2026-12-04
+
+This release makes it easier to open several files at once and keep the
+Find dialog visible while editing.
+
+### Added
+
+- Select and open multiple files from **File → Open**. Files that are already
+  open reuse their existing tabs.
+
+### Fixed
+
+- Keep the non-modal Find dialog above the editor window while allowing
+  editing to continue.
+- Interpret mnemonic markers in Find buttons instead of displaying literal
+  leading underscores.
+
 ## [0.1.8] - 2026-11-18
 
 Patch release focused on flexible custom highlighting and small interaction
